@@ -22,7 +22,7 @@
 
 
 - 2120 신원지
-    - ??
+    - s6820w@gmail.com (sw6820)
 - 2053 김종현
     - john8778@naver.com (gimmaru)
 - 2090 박아멘

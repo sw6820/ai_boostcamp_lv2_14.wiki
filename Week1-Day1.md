@@ -20,8 +20,9 @@
 
 ## 팀원
 
+
 - 2120 신원지
-    - s6820w@gmail.com (sw6820)
+    - ??
 - 2053 김종현
     - john8778@naver.com (gimmaru)
 - 2090 박아멘
@@ -98,6 +99,3 @@
 ### Naive bayes classifer
 - Laplace Smoothing을 통한 처음 보는 단어에 대한 처리
     - 한 번씩 더 봤다고 가정
-
-
-

@@ -29,23 +29,9 @@
 
 
 
-### Day3 과제
-- subword tokenizing 추가된 # 전처리 문제
+### 과제 3
+- subword tokenizing 추가된 `#` 전처리 문제
 - RNN 구조
-
-
-### 남은 일정 계획
-#### 목 
-- 개인적으로 선택 과제 3 마무리 하기!
-- 논문 4시 (Word2Vec)
-- 멘토링 5시 
-    - 질문 사항
-    - perplexity (ppl), repackage_hidden
-    - dropout을 적용하는 곳. hidden과 encoding 이후의 값, decoding 직전이라 하면 뭔가 더 있는가?
-    - 조화평균을 score을 위해 사용하는 경우가 많은데 BLEU는 score에 기하평균을 쓴다. 이유는?
-    - subword tokenizing 추가된 # 전처리 문제
-    - RNN 구조
-
 
 ### 멘토링
 
@@ -57,7 +43,7 @@
 
 
 #### repackage_hidden
-- batch 단위로 hidden layer gradient를 끊어서 계산하기 위해 사용(bptt)
+- batch 단위로 hidden layer gradient를 끊어서 계산하기 위해 사용 (bptt)
  
 #### Dropout
 

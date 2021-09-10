@@ -12,4 +12,6 @@
 </p>
 </details>
 
+### 팀 회고
 
+* [Week1](https://github.com/sw6820/ai_boostcamp_lv2_14/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0-Week1)

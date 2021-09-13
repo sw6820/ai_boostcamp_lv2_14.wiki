@@ -11,6 +11,12 @@
 * [Day5-팀 회고로 대체](https://github.com/sw6820/ai_boostcamp_lv2_14/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0-Week1)
 
 </p>
+
+<p>
+
+* [Day6](https://github.com/sw6820/ai_boostcamp_lv2_14/wiki/Week2-Day6)
+
+</p>
 </details>
 
 ### 팀 회고

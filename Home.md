@@ -18,6 +18,7 @@
 <p>
 
 * [Day6](https://github.com/sw6820/ai_boostcamp_lv2_14/wiki/Week2-Day6)
+* [Day7](https://github.com/sw6820/ai_boostcamp_lv2_14/wiki/Week2-Day7)
 
 </p>
 </details>

@@ -19,9 +19,11 @@
 
 * [Day6](https://github.com/sw6820/ai_boostcamp_lv2_14/wiki/Week2-Day6)
 * [Day7](https://github.com/sw6820/ai_boostcamp_lv2_14/wiki/Week2-Day7)
+* [Day8](https://github.com/sw6820/ai_boostcamp_lv2_14/wiki/Week2-Day8)
 
 </p>
 </details>
+
 
 ### 팀 회고
 
